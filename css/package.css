@@ -1,0 +1,109 @@
+/* body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+} */
+
+.package-hero {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../images/luxury_2.jpg') center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+  font-family: 'Playfair Display', serif;
+  z-index: 2;
+}
+
+.package-hero h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.package-hero h1 span{
+    color: var(--secondary);
+}
+
+.package-hero p {
+  font-size: 18px;
+}
+
+.packages_section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 40px;
+  padding: 60px 40px;
+  max-width: 1536px;
+  margin: auto;
+}
+
+.package_card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 16px rgba(0,0,0,1);
+  transition: transform 0.3s ease;
+  position: relative;
+}
+
+.package_card:hover {
+  transform: translateY(-10px);
+}
+
+.package_card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.package_card:hover img {
+  transform: scale(1.05);
+}
+
+.package_content {
+  padding: 20px;
+  text-align: center;
+}
+
+.package_content h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.package_content .price {
+  color: #d4af37;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.stars {
+  color: #f5b301;
+  margin-bottom: 12px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  background: #d4af37;
+  color: #fff;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #b89329;
+}
+
+.ribbon {
+  position: absolute;
+  top: 15px;
+  left: -20px;
+  background: #ff4757;
+  color: #fff;
+  padding: 5px 20px;
+  transform: rotate(-45deg);
+  font-size: 12px;
+  font-weight: bold;
+}
